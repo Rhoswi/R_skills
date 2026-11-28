@@ -1,0 +1,352 @@
+{
+  "default_preset": "handout",
+  "document": {
+    "default_output": "docx",
+    "default_profiles": ["student", "teacher"],
+    "page": {
+      "width_mm": 210,
+      "height_mm": 297,
+      "orientation": "portrait",
+      "margin_top_mm": 18,
+      "margin_bottom_mm": 18,
+      "margin_left_mm": 20,
+      "margin_right_mm": 18,
+      "header_distance_mm": 11,
+      "footer_distance_mm": 11,
+      "columns": 1,
+      "column_gap_mm": 0,
+      "column_sep": false
+    }
+  },
+  "fonts": {
+    "chinese_body": "宋体",
+    "chinese_heading": "黑体",
+    "chinese_auxiliary": "楷体",
+    "latin_body": "Times New Roman",
+    "latin_heading": "Arial",
+    "math": "Cambria Math"
+  },
+  "styles": {
+    "document_title": {
+      "size_pt": 18,
+      "bold": true,
+      "alignment": "center",
+      "space_before_pt": 0,
+      "space_after_pt": 6,
+      "keep_with_next": true,
+      "snap_to_grid": false
+    },
+    "subtitle": {
+      "size_pt": 10.5,
+      "alignment": "center",
+      "space_before_pt": 0,
+      "space_after_pt": 6,
+      "snap_to_grid": false
+    },
+    "student_info_bar": {
+      "size_pt": 10.5,
+      "alignment": "center",
+      "space_before_pt": 2,
+      "space_after_pt": 8,
+      "snap_to_grid": false
+    },
+    "exam_notice": {
+      "size_pt": 9,
+      "alignment": "left",
+      "line_spacing_min_pt": 15,
+      "space_before_pt": 0,
+      "space_after_pt": 4,
+      "snap_to_grid": false
+    },
+    "section_banner": {
+      "size_pt": 14,
+      "bold": true,
+      "alignment": "center",
+      "space_before_pt": 10,
+      "space_after_pt": 6,
+      "keep_with_next": true,
+      "snap_to_grid": false
+    },
+    "heading_1": {
+      "size_pt": 14,
+      "bold": true,
+      "space_before_pt": 10,
+      "space_after_pt": 4,
+      "keep_with_next": true,
+      "snap_to_grid": false
+    },
+    "heading_2": {
+      "size_pt": 12,
+      "bold": true,
+      "space_before_pt": 8,
+      "space_after_pt": 3,
+      "keep_with_next": true,
+      "snap_to_grid": false
+    },
+    "heading_3": {
+      "size_pt": 10.5,
+      "bold": true,
+      "space_before_pt": 5,
+      "space_after_pt": 2,
+      "keep_with_next": true,
+      "snap_to_grid": false
+    },
+    "heading_4": {
+      "size_pt": 10.5,
+      "bold": true,
+      "space_before_pt": 4,
+      "space_after_pt": 2,
+      "keep_with_next": true,
+      "snap_to_grid": false
+    },
+    "question_group": {
+      "size_pt": 10.5,
+      "bold": true,
+      "space_before_pt": 8,
+      "space_after_pt": 3,
+      "keep_with_next": true,
+      "snap_to_grid": false
+    },
+    "body": {
+      "size_pt": 10.5,
+      "line_spacing_min_pt": 18,
+      "space_after_pt": 4,
+      "alignment": "justify",
+      "snap_to_grid": false
+    },
+    "question": {
+      "size_pt": 10.5,
+      "line_spacing_min_pt": 18,
+      "space_after_pt": 3,
+      "first_line_indent_pt": 0,
+      "hanging_indent_pt": 18,
+      "keep_with_next": true,
+      "snap_to_grid": false
+    },
+    "option": {
+      "size_pt": 10.5,
+      "line_spacing_min_pt": 17,
+      "space_after_pt": 2,
+      "first_line_indent_pt": 0,
+      "hanging_indent_pt": 16,
+      "snap_to_grid": false
+    },
+    "knowledge_label": {
+      "size_pt": 10.5,
+      "bold": true,
+      "space_before_pt": 4,
+      "space_after_pt": 2,
+      "keep_with_next": true,
+      "snap_to_grid": false
+    },
+    "tip_box": {
+      "size_pt": 10.5,
+      "font_role": "auxiliary",
+      "line_spacing_min_pt": 17,
+      "space_before_pt": 3,
+      "space_after_pt": 4,
+      "left_indent_pt": 8,
+      "snap_to_grid": false
+    },
+    "answer_body": {
+      "size_pt": 10.5,
+      "line_spacing_min_pt": 17,
+      "space_after_pt": 3,
+      "snap_to_grid": false
+    },
+    "answer_label": {
+      "size_pt": 10.5,
+      "bold": true,
+      "snap_to_grid": false
+    },
+    "answer_table_cell": {
+      "size_pt": 10.5,
+      "alignment": "center",
+      "line_spacing_min_pt": 15,
+      "space_before_pt": 0,
+      "space_after_pt": 0,
+      "snap_to_grid": false
+    },
+    "caption": {
+      "size_pt": 9,
+      "alignment": "center",
+      "space_before_pt": 3,
+      "space_after_pt": 5,
+      "snap_to_grid": false
+    },
+    "header_footer": {
+      "size_pt": 9,
+      "snap_to_grid": false
+    }
+  },
+  "presets": {
+    "handout": {
+      "description": "课堂导学案 / 同步讲义（A4 纵向单栏，五号 10.5 pt 常规印刷标准）",
+      "page": {
+        "width_mm": 210,
+        "height_mm": 297,
+        "orientation": "portrait",
+        "margin_top_mm": 18,
+        "margin_bottom_mm": 18,
+        "margin_left_mm": 20,
+        "margin_right_mm": 18,
+        "header_distance_mm": 11,
+        "footer_distance_mm": 11,
+        "columns": 1,
+        "column_gap_mm": 0,
+        "column_sep": false
+      },
+      "styles": {}
+    },
+    "handout_loose": {
+      "description": "宽松课堂讲义（A4 纵向单栏，小四 12 pt，适合演示与板书批注）",
+      "page": {
+        "width_mm": 210,
+        "height_mm": 297,
+        "orientation": "portrait",
+        "margin_top_mm": 20,
+        "margin_bottom_mm": 20,
+        "margin_left_mm": 22,
+        "margin_right_mm": 20,
+        "header_distance_mm": 12,
+        "footer_distance_mm": 12,
+        "columns": 1,
+        "column_gap_mm": 0,
+        "column_sep": false
+      },
+      "styles": {
+        "document_title": {"size_pt": 22, "space_after_pt": 10},
+        "subtitle": {"size_pt": 12, "space_after_pt": 8},
+        "student_info_bar": {"size_pt": 12, "space_after_pt": 8},
+        "heading_1": {"size_pt": 15, "space_before_pt": 12, "space_after_pt": 6},
+        "heading_2": {"size_pt": 14, "space_before_pt": 9, "space_after_pt": 4},
+        "heading_3": {"size_pt": 12, "space_before_pt": 6, "space_after_pt": 3},
+        "heading_4": {"size_pt": 12, "space_before_pt": 5, "space_after_pt": 3},
+        "question_group": {"size_pt": 12, "space_before_pt": 9, "space_after_pt": 4},
+        "body": {"size_pt": 12, "line_spacing_min_pt": 20, "space_after_pt": 6},
+        "question": {"size_pt": 12, "line_spacing_min_pt": 20, "space_after_pt": 4, "hanging_indent_pt": 20},
+        "option": {"size_pt": 12, "line_spacing_min_pt": 19, "space_after_pt": 2, "hanging_indent_pt": 18},
+        "knowledge_label": {"size_pt": 12},
+        "tip_box": {"size_pt": 12, "line_spacing_min_pt": 19},
+        "answer_body": {"size_pt": 10.5, "line_spacing_min_pt": 18, "space_after_pt": 4},
+        "answer_label": {"size_pt": 10.5}
+      }
+    },
+    "worksheet": {
+      "description": "课时作业 / 同步分层练（A4 纵向单栏紧凑，便于 2/4 页控页印刷）",
+      "page": {
+        "width_mm": 210,
+        "height_mm": 297,
+        "orientation": "portrait",
+        "margin_top_mm": 16,
+        "margin_bottom_mm": 16,
+        "margin_left_mm": 18,
+        "margin_right_mm": 18,
+        "header_distance_mm": 10,
+        "footer_distance_mm": 10,
+        "columns": 1,
+        "column_gap_mm": 0,
+        "column_sep": false
+      },
+      "styles": {
+        "document_title": {"size_pt": 16, "space_after_pt": 4},
+        "subtitle": {"size_pt": 10.5, "space_after_pt": 4},
+        "student_info_bar": {"size_pt": 10.5, "space_after_pt": 6},
+        "heading_1": {"size_pt": 12, "space_before_pt": 8, "space_after_pt": 3},
+        "heading_2": {"size_pt": 10.5, "space_before_pt": 6, "space_after_pt": 2},
+        "body": {"size_pt": 10.5, "line_spacing_min_pt": 16.5, "space_after_pt": 3},
+        "question": {"size_pt": 10.5, "line_spacing_min_pt": 16.5, "space_after_pt": 2.5},
+        "option": {"size_pt": 10.5, "line_spacing_min_pt": 16, "space_after_pt": 1.5}
+      }
+    },
+    "exam_a4": {
+      "description": "A4 单栏标准测验 / 月考 / 专题测试卷",
+      "page": {
+        "width_mm": 210,
+        "height_mm": 297,
+        "orientation": "portrait",
+        "margin_top_mm": 18,
+        "margin_bottom_mm": 18,
+        "margin_left_mm": 20,
+        "margin_right_mm": 18,
+        "header_distance_mm": 11,
+        "footer_distance_mm": 11,
+        "columns": 1,
+        "column_gap_mm": 0,
+        "column_sep": false
+      },
+      "styles": {
+        "document_title": {"size_pt": 18, "space_after_pt": 4},
+        "subtitle": {"size_pt": 10.5, "space_after_pt": 4},
+        "heading_1": {"size_pt": 12, "space_before_pt": 8, "space_after_pt": 3},
+        "heading_2": {"size_pt": 10.5, "space_before_pt": 6, "space_after_pt": 2},
+        "body": {"size_pt": 10.5, "line_spacing_min_pt": 17.5, "space_after_pt": 3},
+        "question": {"size_pt": 10.5, "line_spacing_min_pt": 17.5, "space_after_pt": 3},
+        "option": {"size_pt": 10.5, "line_spacing_min_pt": 16.5, "space_after_pt": 2}
+      }
+    },
+    "exam_a3": {
+      "description": "A3 横向双栏标准试卷（左装订/密封边距 28 mm，适合学校速印双面折页）",
+      "page": {
+        "width_mm": 420,
+        "height_mm": 297,
+        "orientation": "landscape",
+        "margin_top_mm": 18,
+        "margin_bottom_mm": 18,
+        "margin_left_mm": 28,
+        "margin_right_mm": 18,
+        "header_distance_mm": 11,
+        "footer_distance_mm": 11,
+        "columns": 2,
+        "column_gap_mm": 16,
+        "column_sep": true
+      },
+      "styles": {
+        "document_title": {"size_pt": 18, "space_after_pt": 4},
+        "subtitle": {"size_pt": 10.5, "space_after_pt": 4},
+        "heading_1": {"size_pt": 12, "space_before_pt": 7, "space_after_pt": 2.5},
+        "heading_2": {"size_pt": 10.5, "space_before_pt": 5, "space_after_pt": 2},
+        "body": {"size_pt": 10.5, "line_spacing_min_pt": 16.5, "space_after_pt": 2.5},
+        "question": {"size_pt": 10.5, "line_spacing_min_pt": 16.5, "space_after_pt": 2.5},
+        "option": {"size_pt": 10.5, "line_spacing_min_pt": 16, "space_after_pt": 1.5}
+      }
+    }
+  },
+  "answer_space_defaults_mm": {
+    "choice": 10,
+    "fill_blank": 12,
+    "short_answer": 30,
+    "drawing": 45,
+    "experiment": 50,
+    "calculation_medium": 55,
+    "calculation_comprehensive": 85
+  },
+  "table": {
+    "border_pt": 0.5,
+    "header_bottom_border_pt": 1.0,
+    "repeat_header": true,
+    "cant_split_rows": true,
+    "cell_margin_top_bottom_pt": 3,
+    "cell_margin_left_right_pt": 5
+  },
+  "figure": {
+    "preferred_formats": ["svg", "emf", "png"],
+    "minimum_raster_dpi": 300,
+    "recommended_line_art_dpi": 600,
+    "layout": "inline_with_text",
+    "keep_aspect_ratio": true,
+    "minimum_print_text_pt": 9
+  },
+  "pagination": {
+    "answer_key_page_break_before": true,
+    "solution_page_break_before": true,
+    "avoid_orphan_question_number": true,
+    "avoid_split_choice_question": true,
+    "target_print_page_multiples": [2, 4, 6, 8]
+  },
+  "print": {
+    "body_color": "#000000",
+    "background": "#FFFFFF",
+    "color_only_encoding": false
+  }
+}

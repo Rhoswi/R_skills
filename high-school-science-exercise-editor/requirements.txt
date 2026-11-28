@@ -1,0 +1,3 @@
+# Python dependency for the optional reference-DOCX builder.
+# Pandoc is a separate cross-platform executable, not a pip package.
+python-docx>=1.1.0,<2.0
